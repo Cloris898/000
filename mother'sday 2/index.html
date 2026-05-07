@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mother's Day 💗</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Quicksand:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <audio id="bgm" loop>
+        <source src="music.mp3" type="audio/mp3">
+    </audio>
+
+    <div id="petals-container"></div>
+
+    <div id="loading-screen">
+
+        <div class="loading-content">
+
+            <div class="loading-heart">💗</div>
+
+            <h1>Loading...</h1>
+
+            <p>正在加载妈妈专属祝福</p>
+
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <section class="page active" id="page1">
+
+        <img src="assets/flower.png" class="sticker sticker1">
+        <img src="assets/happy.png" class="sticker sticker2">
+      
+        <div class="envelope-wrapper">
+
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-paper">
+
+                    <p>To Mom 💕</p>
+
+                </div>
+
+                <div class="envelope-flap"></div>
+
+            </div>
+
+        </div>
+
+        <h1 class="main-title">
+            你收到一份新的祝福
+        </h1>
+
+        <p class="sub-text">
+            点击信封打开
+        </p>
+
+    </section>
+
+    <section class="page" id="page2">
+
+        <img src="assets/flower.png" class="floating flower-left">
+        <img src="assets/happy.png" class="floating butterfly-right">
+
+        <div class="title-box">
+
+            <h1 class="fade-in">
+                母亲节快乐
+            </h1>
+
+            <h2 class="fade-in delay-1">
+                Happy Mother's Day
+            </h2>
+
+            <h3 class="fade-in delay-2">
+                Thank you for everything 💗
+            </h3>
+
+        </div>
+
+        <p class="click-tip">
+            点击屏幕继续
+        </p>
+
+    </section>
+
+    <section class="page" id="page3">
+
+    <div class="letter-box">
+
+        <h1 class="type-text" id="letter-text"></h1>
+
+    </div>
+
+    <p class="click-tip">
+        点击重新开始
+    </p>
+
+</section>
+
+    <button id="music-btn">
+        ♫
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+</html>
